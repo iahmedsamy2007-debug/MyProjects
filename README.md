@@ -1,16 +1,15 @@
-# C++ Projects
+# My C++ Projects
 
-A collection of my C++ console applications and practice projects.
+C++ practice programs for college.
 
-## Projects Included
+## Programs
 
-### 1. Simple Calculator (`calculator.cpp`)
-An interactive console calculator that performs basic arithmetic operations (`+`, `-`, `*`, `/`) with division-by-zero handling and continuous calculation support.
+- `calculator.cpp` - Basic calculator (+, -, *, /) that keeps running until you exit.
+- `age_calculator.cpp` - Calculates your exact age from your birth date and prints an event for that day.
 
-## How to Run
-1. Open the `.cpp` file in any C++ IDE or editor (like VS Code or Code::Blocks).
-2. Compile and run the file using `g++`:
-   ```bash
-   g++ calculator.cpp -o calculator
-   ./calculator
-   ```
+## Run
+
+```bash
+g++ calculator.cpp -o calculator
+./calculator
+```
